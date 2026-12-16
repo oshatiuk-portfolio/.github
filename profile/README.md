@@ -1,4 +1,4 @@
-<img src="./assets/oleksandr-oshatiuk.jpg" width="128" height="128" alt="Oleksandr Oshatiuk" />
+<img src="./assets/my_foto.jpg" width="128" height="128" alt="Oleksandr Oshatiuk" />
 
 # Oleksandr Oshatiuk | Data & Automation
 
