@@ -20,4 +20,4 @@ I started with a Python course project: search a MySQL film catalog and log sear
 
 **Possible use:** help a sales rep narrow a large catalogue during a customer call. The working demo searches fictional films and logs queries; product comparison, stock checks, and customer records are proposed extensions.
 
-[Sakila repository and local demo](https://github.com/aleck77/sakila_web) · [Open six-slide PDF](https://github.com/aleck77/sakila_web/blob/main/presentation/Sakila-Portfolio-Final.pdf) · [Watch on YouTube](https://www.youtube.com/shorts/H1EKvhiFUew) · [Download MP4](https://github.com/aleck77/sakila_web/blob/main/presentation/Sakila-Motion-Final.mp4)
+[Sakila repository and local demo](https://github.com/aleck77/sakila_web) · [Current six-slide PDF](https://github.com/aleck77/sakila_web/blob/main/presentation/Sakila-Catalog-Case-Preview.pdf) · [Current 38-second MP4](https://github.com/aleck77/sakila_web/blob/main/presentation/Sakila-Catalog-Motion-Preview.mp4) · [Earlier walkthrough on YouTube](https://www.youtube.com/shorts/H1EKvhiFUew)
