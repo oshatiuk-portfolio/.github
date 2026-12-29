@@ -21,3 +21,13 @@ I started with a Python course project: search a MySQL film catalog and log sear
 **Possible use:** help a sales rep narrow a large catalogue during a customer call. The working demo searches fictional films and logs queries; product comparison, stock checks, and customer records are proposed extensions.
 
 [Sakila repository and local demo](https://github.com/aleck77/sakila_web) · [Current six-slide PDF](https://github.com/aleck77/sakila_web/blob/main/presentation/Sakila-Catalog-Case-Preview.pdf) · [Current 38-second MP4](https://github.com/aleck77/sakila_web/blob/main/presentation/Sakila-Catalog-Motion-Preview.mp4) · [Watch the current Short on YouTube](https://www.youtube.com/shorts/X_0Nn2aRnQA) · [Earlier walkthrough on YouTube](https://www.youtube.com/shorts/H1EKvhiFUew)
+
+## 03 · Olist | Power BI final assessment
+
+**From practice to a complete BI report.**
+
+For the final assessment of my Power BI module, I prepared eight CSV files from the Brazilian Olist e-commerce dataset, covering 99,441 order records. I used Power Query to prepare the data and merge category translations, built the relationships and a custom calendar, and wrote 55 business measures and six data-quality checks in DAX.
+
+The report combines Sales, Logistics, Payments and Reviews with an executive summary. My background in managing business processes shaped the questions behind the visuals: delivery performance, customer feedback and operational priorities. This case is a retrospective of the assessment; the original report is preserved.
+
+[Interactive Power BI report](https://app.powerbi.com/view?r=eyJrIjoiNDBiZTY4MzQtZDAzMC00Njg2LWExNzAtNGNkZjM2ODhhNTliIiwidCI6IjNjMDdhYWQ5LTE0MjEtNDczZi1hZjA1LTJkZDBiNzBkY2NlMCIsImMiOjl9) · [Six-slide PDF](https://github.com/aleck77/powerbi/blob/main/portfolio/Olist-PowerBI-Final-Assessment-LinkedIn.pdf) · [Power BI repository](https://github.com/aleck77/powerbi)
